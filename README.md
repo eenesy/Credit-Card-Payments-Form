@@ -7,7 +7,8 @@ Side Description: A secure payment form optimized for data entry. Responsive des
 Here we have project screenshot:
 
 <img width="1578" height="987" alt="Ekran görüntüsü 2025-12-03 172849" src="https://github.com/user-attachments/assets/92f2bbf1-346e-4432-be60-50192ea1e000" />
--------------------------------------------------------------------------------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------------------------------------------------------------------------------
+
 🙌 Support & Feedback
 If you find this project helpful or inspiring, feel free to give it a ⭐️ star and share it with others. For suggestions, improvements, or bug reports, open an issue or reach out directly. Your support keeps the code alive and evolving!
 
